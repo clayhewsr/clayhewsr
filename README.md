@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I'm Christopher Layhew Sr
 
-<!--
-**clayhewsr/clayhewsr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Independent AI Systems Architect
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm building open-source engineering projects focused on:
+
+- 🤖 AI Infrastructure
+- 🖥️ Distributed Systems
+- 🌊 Sustainable Data Center Technologies
+- 📊 Monitoring & Automation
+- ⚡ High-Performance Computing
+
+## Featured Projects
+
+### 🌊 Data Center Water & Heat Loop Ecosystem
+Closed-loop water reuse, advanced cooling, waste-heat recovery, and AI optimization for large-scale AI infrastructure.
+
+### 🧠 Helix Core
+A modular AI systems architecture focused on scalable infrastructure and engineering software.
+
+### 📡 Delta Node Monitor
+A monitoring platform for AI compute nodes, telemetry, orchestration, and distributed systems.
+
+## Current Goals
+
+- Build practical open-source engineering projects.
+- Share technical documentation.
+- Learn from and contribute to the open-source community.
+
+---
+
+Thanks for visiting my GitHub profile!
